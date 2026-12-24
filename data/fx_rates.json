@@ -1,0 +1,87 @@
+{
+  "updated_at": "2026-12-24T09:00:00Z",
+  "base": "USD",
+  "rates": {
+    "USD": 1.0,
+    "KES": 129.50,
+    "UGX": 3680.00,
+    "TZS": 2650.00,
+    "RWF": 1380.00,
+    "NGN": 1540.00,
+    "GHS": 15.80,
+    "ZAR": 18.10,
+    "EGP": 49.50,
+    "GBP": 0.79,
+    "EUR": 0.95,
+    "CHF": 0.89,
+    "CAD": 1.39,
+    "AUD": 1.56,
+    "NZD": 1.72,
+    "INR": 84.80,
+    "PKR": 278.50,
+    "BDT": 119.50,
+    "PHP": 58.60,
+    "IDR": 15950.00,
+    "JPY": 156.20,
+    "CNY": 7.29,
+    "AED": 3.6725,
+    "SAR": 3.75,
+    "BRL": 6.05
+  },
+  "providers": [
+    {
+      "name": "Wise",
+      "fee_percent": 0.65,
+      "fixed_fee_usd": 1.50,
+      "fx_markup_percent": 0.0,
+      "speed": "Hours",
+      "best_for": "Mid-market rate & bank transfers",
+      "url": "https://wise.com"
+    },
+    {
+      "name": "Remitly",
+      "fee_percent": 0.40,
+      "fixed_fee_usd": 1.99,
+      "fx_markup_percent": 1.25,
+      "speed": "Minutes (M-Pesa / Mobile Money)",
+      "best_for": "Instant mobile wallet & cash pickup",
+      "url": "https://remitly.com"
+    },
+    {
+      "name": "WorldRemit",
+      "fee_percent": 0.50,
+      "fixed_fee_usd": 2.99,
+      "fx_markup_percent": 1.50,
+      "speed": "Minutes",
+      "best_for": "Africa & Asia mobile money corridors",
+      "url": "https://worldremit.com"
+    },
+    {
+      "name": "Payoneer",
+      "fee_percent": 1.00,
+      "fixed_fee_usd": 0.0,
+      "fx_markup_percent": 2.00,
+      "speed": "1–2 Business Days",
+      "best_for": "Freelancer & marketplace payouts",
+      "url": "https://payoneer.com"
+    },
+    {
+      "name": "Sendwave",
+      "fee_percent": 0.0,
+      "fixed_fee_usd": 0.0,
+      "fx_markup_percent": 1.65,
+      "speed": "Instant",
+      "best_for": "Zero-fee mobile transfers (US/UK/EU to Africa)",
+      "url": "https://sendwave.com"
+    },
+    {
+      "name": "Western Union",
+      "fee_percent": 0.80,
+      "fixed_fee_usd": 4.99,
+      "fx_markup_percent": 2.40,
+      "speed": "Minutes (Cash / Bank)",
+      "best_for": "Global cash pickup locations",
+      "url": "https://westernunion.com"
+    }
+  ]
+}
