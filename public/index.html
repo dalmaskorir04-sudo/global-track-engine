@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Track Engine — Live FX, Import Duty, Tech Resale & AI Index</title>
+  <meta name="description" content="Free real-time global index for cross-border currency transfers, customs import duty, used tech resale prices, nomad living costs, and AI token pricing." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">🌐 GlobalTrack<span>Engine</span></div>
+      <div class="currency-control">
+        <label for="displayCurrency">Display Currency:</label>
+        <select id="displayCurrency"></select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="ad-slot" id="ad-top">Advertisement Slot (728×90 Responsive)</div>
+
+    <section class="hero">
+      <h1>True Global Cost & Value Index</h1>
+      <p id="lastUpdated">Loading live global rates...</p>
+    </section>
+
+    <nav class="tabs" id="engineTabs">
+      <button class="tab active" data-tab="fx">1. FX & Remittance</button>
+      <button class="tab" data-tab="duty">2. Import Duty</button>
+      <button class="tab" data-tab="tech">3. Used Tech Index</button>
+      <button class="tab" data-tab="nomad">4. Nomad & eSIM</button>
+      <button class="tab" data-tab="ai">5. AI Token Pricing</button>
+    </nav>
+
+    <section id="engineWorkspace" class="card"></section>
+
+    <div class="ad-slot" id="ad-bottom">Advertisement Slot (Responsive In-Feed)</div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>100% Free Global Data Utility • No Signup Required</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
