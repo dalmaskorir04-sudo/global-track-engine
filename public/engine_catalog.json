@@ -1,0 +1,52 @@
+{
+  "import_duty": [
+    { "country": "Kenya (KE)", "category": "Laptops & Computers", "duty_pct": 0.0, "vat_pct": 16.0, "extra_fees_pct": 4.5, "partner_url": "https://myus.com" },
+    { "country": "Kenya (KE)", "category": "Smartphones & Tablets", "duty_pct": 10.0, "vat_pct": 16.0, "extra_fees_pct": 4.5, "partner_url": "https://myus.com" },
+    { "country": "Kenya (KE)", "category": "Pro Cameras & Lenses", "duty_pct": 10.0, "vat_pct": 16.0, "extra_fees_pct": 4.5, "partner_url": "https://myus.com" },
+    { "country": "Kenya (KE)", "category": "General Electronics & Audio", "duty_pct": 25.0, "vat_pct": 16.0, "extra_fees_pct": 4.5, "partner_url": "https://myus.com" },
+    { "country": "Uganda (UG)", "category": "Laptops & Electronics", "duty_pct": 10.0, "vat_pct": 18.0, "extra_fees_pct": 3.0, "partner_url": "https://shipito.com" },
+    { "country": "Nigeria (NG)", "category": "Smartphones & Laptops", "duty_pct": 5.0, "vat_pct": 7.5, "extra_fees_pct": 2.0, "partner_url": "https://shipito.com" },
+    { "country": "Nigeria (NG)", "category": "Cameras & Studio Gear", "duty_pct": 10.0, "vat_pct": 7.5, "extra_fees_pct": 2.0, "partner_url": "https://shipito.com" },
+    { "country": "South Africa (ZA)", "category": "Consumer Electronics", "duty_pct": 0.0, "vat_pct": 15.0, "extra_fees_pct": 1.5, "partner_url": "https://myus.com" },
+    { "country": "United Kingdom (UK)", "category": "Electronics (>£135)", "duty_pct": 2.5, "vat_pct": 20.0, "extra_fees_pct": 1.5, "partner_url": "https://myus.com" },
+    { "country": "European Union (EU)", "category": "Electronics (>€150)", "duty_pct": 3.0, "vat_pct": 21.0, "extra_fees_pct": 1.5, "partner_url": "https://shipito.com" },
+    { "country": "Canada (CA)", "category": "Tech & Camera Gear", "duty_pct": 0.0, "vat_pct": 13.0, "extra_fees_pct": 1.0, "partner_url": "https://shipito.com" },
+    { "country": "Australia (AU)", "category": "Gear & Tech (>A$1,000)", "duty_pct": 5.0, "vat_pct": 10.0, "extra_fees_pct": 2.0, "partner_url": "https://myus.com" },
+    { "country": "UAE (AE)", "category": "Electronics & Laptops", "duty_pct": 5.0, "vat_pct": 5.0, "extra_fees_pct": 1.0, "partner_url": "https://myus.com" },
+    { "country": "India (IN)", "category": "Personal Electronics", "duty_pct": 20.0, "vat_pct": 18.0, "extra_fees_pct": 2.0, "partner_url": "https://shipito.com" }
+  ],
+  "tech_resale": [
+    { "item": "Apple MacBook Air 13.6\" M3", "category": "Laptops", "avg_sold_usd": 952, "good_buy_usd": 650, "trend": "-3.2%", "url": "https://ebay.com" },
+    { "item": "Apple MacBook Pro 14\" M3 Pro", "category": "Laptops", "avg_sold_usd": 1490, "good_buy_usd": 1100, "trend": "-2.1%", "url": "https://ebay.com" },
+    { "item": "Sony Alpha A7 IV Body", "category": "Cameras", "avg_sold_usd": 1890, "good_buy_usd": 1450, "trend": "+1.4%", "url": "https://ebay.com" },
+    { "item": "Sony Alpha A7 III Body", "category": "Cameras", "avg_sold_usd": 1120, "good_buy_usd": 820, "trend": "-1.8%", "url": "https://ebay.com" },
+    { "item": "Fujifilm X100V Digital Camera", "category": "Cameras", "avg_sold_usd": 1480, "good_buy_usd": 1150, "trend": "+4.1%", "url": "https://ebay.com" },
+    { "item": "Canon EOS R6 Mark II Body", "category": "Cameras", "avg_sold_usd": 1790, "good_buy_usd": 1380, "trend": "-0.9%", "url": "https://ebay.com" },
+    { "item": "DJI Mini 4 Pro Fly More Combo", "category": "Drones", "avg_sold_usd": 840, "good_buy_usd": 610, "trend": "-2.5%", "url": "https://ebay.com" },
+    { "item": "Milwaukee M18 Fuel Impact & Drill Kit", "category": "Power Tools", "avg_sold_usd": 295, "good_buy_usd": 195, "trend": "+0.8%", "url": "https://ebay.com" },
+    { "item": "Pioneer DJ DDJ-FLX4 Controller", "category": "DJ & Audio", "avg_sold_usd": 275, "good_buy_usd": 190, "trend": "+2.2%", "url": "https://ebay.com" },
+    { "item": "Breville Barista Express BES870XL", "category": "Espresso", "avg_sold_usd": 465, "good_buy_usd": 310, "trend": "-1.1%", "url": "https://ebay.com" }
+  ],
+  "nomad_esim": [
+    { "city": "Nairobi, Kenya", "monthly_usd": 1150, "visa_days": "90 Days (eTA)", "esim_10gb_usd": 18, "url": "https://airalo.com" },
+    { "city": "Cape Town, South Africa", "monthly_usd": 1450, "visa_days": "90 Days", "esim_10gb_usd": 16, "url": "https://airalo.com" },
+    { "city": "Bangkok, Thailand", "monthly_usd": 1350, "visa_days": "60 Days", "esim_10gb_usd": 9, "url": "https://airalo.com" },
+    { "city": "Bali (Canggu), Indonesia", "monthly_usd": 1400, "visa_days": "60 Days (VoA)", "esim_10gb_usd": 11, "url": "https://airalo.com" },
+    { "city": "Dubai, UAE", "monthly_usd": 2850, "visa_days": "30–60 Days", "esim_10gb_usd": 19, "url": "https://airalo.com" },
+    { "city": "Lisbon, Portugal", "monthly_usd": 2450, "visa_days": "90 Days (Schengen)", "esim_10gb_usd": 14, "url": "https://airalo.com" },
+    { "city": "London, United Kingdom", "monthly_usd": 3400, "visa_days": "180 Days", "esim_10gb_usd": 12, "url": "https://airalo.com" },
+    { "city": "Medellin, Colombia", "monthly_usd": 1280, "visa_days": "90 Days", "esim_10gb_usd": 16, "url": "https://airalo.com" },
+    { "city": "Mexico City, Mexico", "monthly_usd": 1650, "visa_days": "180 Days", "esim_10gb_usd": 18, "url": "https://airalo.com" },
+    { "city": "Tokyo, Japan", "monthly_usd": 2200, "visa_days": "90 Days", "esim_10gb_usd": 13, "url": "https://airalo.com" }
+  ],
+  "ai_models": [
+    { "model": "Gemini 2.5 Flash", "provider": "Google", "input_1m_usd": 0.15, "output_1m_usd": 0.60, "context": "1M tokens", "url": "https://google.dev" },
+    { "model": "Gemini 2.5 Pro", "provider": "Google", "input_1m_usd": 1.25, "output_1m_usd": 10.00, "context": "2M tokens", "url": "https://google.dev" },
+    { "model": "DeepSeek V3", "provider": "DeepSeek", "input_1m_usd": 0.27, "output_1m_usd": 1.10, "context": "128K tokens", "url": "https://deepseek.com" },
+    { "model": "GPT-4o Mini", "provider": "OpenAI", "input_1m_usd": 0.15, "output_1m_usd": 0.60, "context": "128K tokens", "url": "https://openai.com" },
+    { "model": "GPT-4o", "provider": "OpenAI", "input_1m_usd": 2.50, "output_1m_usd": 10.00, "context": "128K tokens", "url": "https://openai.com" },
+    { "model": "Claude 3.5 Haiku", "provider": "Anthropic", "input_1m_usd": 0.80, "output_1m_usd": 4.00, "context": "200K tokens", "url": "https://anthropic.com" },
+    { "model": "Claude 3.7 Sonnet", "provider": "Anthropic", "input_1m_usd": 3.00, "output_1m_usd": 15.00, "context": "200K tokens", "url": "https://anthropic.com" },
+    { "model": "Llama 3.3 70B (Groq)", "provider": "Meta / Groq", "input_1m_usd": 0.59, "output_1m_usd": 0.79, "context": "128K tokens", "url": "https://groq.com" }
+  ]
+}
