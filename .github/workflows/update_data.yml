@@ -20,8 +20,12 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Fetch live FX rates & sync public JSON
-        run: python scripts/fetch_fx.py
+      - name: Fetch live FX rates & build static SEO pages
+        run: |
+          python scripts/fetch_fx.py
+          python scripts/build_pages.py
+          
+          
 
       - name: Commit and push updated data
         run: |
