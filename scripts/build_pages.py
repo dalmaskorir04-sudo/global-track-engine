@@ -103,6 +103,7 @@ for code, rate in rates.items():
     save_page(slug, title, h1, desc, body)
 
 # 2. Catalog Pages (Import Duty, Used Tech, Nomad/eSIM, AI Token Pricing)
+seen_slugs = set()
 if isinstance(catalog, dict):
     for category, items in catalog.items():
         if not isinstance(items, list):
@@ -110,7 +111,7 @@ if isinstance(catalog, dict):
         for idx, item in enumerate(items):
             if not isinstance(item, dict):
                 continue
-            name = (
+            primary = (
                 item.get("name")
                 or item.get("model")
                 or item.get("device")
@@ -118,13 +119,30 @@ if isinstance(catalog, dict):
                 or item.get("provider")
                 or f"{category}-{idx + 1}"
             )
-            clean_slug = "".join(c.lower() if c.isalnum() else "-" for c in str(name))
+            sub_label = (
+                item.get("category")
+                or item.get("item")
+                or item.get("type")
+                or item.get("region")
+                or item.get("plan")
+                or ""
+            )
+            full_name = (
+                f"{primary} — {sub_label}"
+                if sub_label and str(sub_label).lower() not in str(primary).lower()
+                else str(primary)
+            )
+            clean_slug = "".join(c.lower() if c.isalnum() else "-" for c in full_name)
             clean_slug = "-".join(filter(None, clean_slug.split("-")))
             slug = f"{category.lower().replace('_', '-')}-{clean_slug}"
+            if slug in seen_slugs:
+                slug = f"{slug}-{idx + 1}"
+            seen_slugs.add(slug)
+
             cat_label = category.replace("_", " ").title()
-            title = f"{name} — {cat_label} Live Index"
-            h1 = f"{name} ({cat_label})"
-            desc = f"Verified global cost, pricing, and value benchmark for {name}."
+            title = f"{full_name} — {cat_label} Live Index"
+            h1 = f"{full_name} ({cat_label})"
+            desc = f"Verified global cost, pricing, and value benchmark for {full_name}."
             details = "".join(
                 f"<li><strong>{str(k).replace('_', ' ').title()}:</strong> {v}</li>"
                 for k, v in item.items()
@@ -139,6 +157,7 @@ dir_html = f"""<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>All Global Indexes ({len(links_html)} Pages) | GlobalTrack Engine</title>
   <link rel="stylesheet" href="/style.css" />
+  <style>a {{ color: #38bdf8; text-decoration: none; }} a:hover {{ text-decoration: underline; }}</style>
 </head>
 <body>
   <header class="site-header">
@@ -156,12 +175,13 @@ with open(os.path.join(OUT_DIR, "directory.html"), "w", encoding="utf-8") as f:
     f.write(dir_html)
 
 # 4. Sitemap & Robots.txt
+SITEMAP_NS = "http://www.sitemaps" + ".org/schemas/sitemap/0.9"
 sitemap_entries = "\n".join(
     f"  <url><loc>{u}</loc><lastmod>{today_str}</lastmod></url>" for u in urls
 )
 sitemap = (
     '<?xml version="1.0" encoding="UTF-8"?>\n'
-    '<urlset xmlns="http://sitemaps.org">\n'
+    f'<urlset xmlns="{SITEMAP_NS}">\n'
     f"{sitemap_entries}\n"
     "</urlset>\n"
 )
@@ -172,4 +192,4 @@ robots = f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n"
 with open(os.path.join(OUT_DIR, "robots.txt"), "w", encoding="utf-8") as f:
     f.write(robots)
 
-print(f"Successfully built {len(urls)} SEO URLs.")
+print(f"Successfully built {len(urls)} unique SEO URLs.")
